@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main()
+{
+int i
+i=1
+while( i<=5);
+{
+    printf("\n");
+    j=i;
+    while(j<=i);
+    {
+        printf("*");
+        j++;
+    }
+}
+return 0
+}

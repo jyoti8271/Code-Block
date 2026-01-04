@@ -1,0 +1,31 @@
+#include<stdio.h>
+int main()
+{
+    int a[10],i,j,t;
+    for(i=0;i<=10;i++)
+    {
+
+    }
+        printf ("enter the number\n");
+        scanf("%d",a[i]);
+     }
+for(i=0;i<9;i++)
+
+
+
+    for(j=j+1;j<10;j++)
+{
+    if a[i]>a[j]
+    {
+        t=a[i];
+        a[i]=a[j]
+        a[j]=t;
+    }
+}
+
+printf("after the sorting");
+for(i=0;i<=10;i++)
+printf("%d",a[i]);
+return 0;
+}
+
